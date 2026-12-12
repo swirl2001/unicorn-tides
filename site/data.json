@@ -1,6 +1,6 @@
 {
- "generated": "2026-12-10T23:35:31.331484-08:00",
- "generated_local": "Thu Dec 10, 11:35 PM",
+ "generated": "2026-12-11T23:39:28.350944-08:00",
+ "generated_local": "Fri Dec 11, 11:39 PM",
  "horizon": "Feb 28, 2031",
  "short_horizon": "Feb 28, 2029",
  "rule": {
@@ -86,7 +86,7 @@
    "sunrise": "7:20 am",
    "sunset": "4:54 pm",
    "leave_sf": "11:38 am",
-   "days_away": 11
+   "days_away": 10
   },
   {
    "curve": [
@@ -163,7 +163,7 @@
    "sunrise": "7:20 am",
    "sunset": "4:55 pm",
    "leave_sf": "12:06 pm",
-   "days_away": 12
+   "days_away": 11
   },
   {
    "curve": [
@@ -240,7 +240,7 @@
    "sunrise": "7:21 am",
    "sunset": "4:55 pm",
    "leave_sf": "12:46 pm",
-   "days_away": 13
+   "days_away": 12
   },
   {
    "curve": [
@@ -317,7 +317,7 @@
    "sunrise": "7:21 am",
    "sunset": "5:17 pm",
    "leave_sf": "11:21 am",
-   "days_away": 40
+   "days_away": 39
   },
   {
    "curve": [
@@ -394,7 +394,7 @@
    "sunrise": "7:21 am",
    "sunset": "5:18 pm",
    "leave_sf": "11:56 am",
-   "days_away": 41
+   "days_away": 40
   },
   {
    "curve": [
@@ -471,7 +471,7 @@
    "sunrise": "7:20 am",
    "sunset": "5:19 pm",
    "leave_sf": "12:40 pm",
-   "days_away": 42
+   "days_away": 41
   },
   {
    "curve": [
@@ -548,7 +548,7 @@
    "sunrise": "7:20 am",
    "sunset": "5:21 pm",
    "leave_sf": "1:29 pm",
-   "days_away": 43
+   "days_away": 42
   },
   {
    "curve": [
@@ -633,7 +633,7 @@
    "sunrise": "6:57 am",
    "sunset": "5:50 pm",
    "leave_sf": "11:13 am",
-   "days_away": 69
+   "days_away": 68
   },
   {
    "curve": [
@@ -718,7 +718,7 @@
    "sunrise": "6:56 am",
    "sunset": "5:51 pm",
    "leave_sf": "11:54 am",
-   "days_away": 70
+   "days_away": 69
   },
   {
    "curve": [
@@ -803,7 +803,7 @@
    "sunrise": "6:55 am",
    "sunset": "5:52 pm",
    "leave_sf": "12:41 pm",
-   "days_away": 71
+   "days_away": 70
   },
   {
    "curve": [
@@ -888,7 +888,7 @@
    "sunrise": "6:26 am",
    "sunset": "7:49 pm",
    "leave_sf": "5:06 am",
-   "days_away": 133
+   "days_away": 132
   },
   {
    "curve": [
@@ -973,7 +973,7 @@
    "sunrise": "6:08 am",
    "sunset": "8:03 pm",
    "leave_sf": "4:48 am",
-   "days_away": 148
+   "days_away": 147
   },
   {
    "curve": [
@@ -1058,7 +1058,7 @@
    "sunrise": "6:05 am",
    "sunset": "8:06 pm",
    "leave_sf": "5:21 am",
-   "days_away": 151
+   "days_away": 150
   },
   {
    "curve": [
@@ -1143,7 +1143,7 @@
    "sunrise": "6:04 am",
    "sunset": "8:06 pm",
    "leave_sf": "6:31 am",
-   "days_away": 152
+   "days_away": 151
   },
   {
    "curve": [
@@ -1228,7 +1228,7 @@
    "sunrise": "5:56 am",
    "sunset": "8:15 pm",
    "leave_sf": "4:36 am",
-   "days_away": 162
+   "days_away": 161
   },
   {
    "curve": [
@@ -1313,7 +1313,7 @@
    "sunrise": "5:48 am",
    "sunset": "8:27 pm",
    "leave_sf": "4:28 am",
-   "days_away": 179
+   "days_away": 178
   },
   {
    "curve": [
@@ -1398,7 +1398,7 @@
    "sunrise": "5:48 am",
    "sunset": "8:28 pm",
    "leave_sf": "5:02 am",
-   "days_away": 180
+   "days_away": 179
   },
   {
    "curve": [
@@ -1483,7 +1483,7 @@
    "sunrise": "5:48 am",
    "sunset": "8:28 pm",
    "leave_sf": "6:14 am",
-   "days_away": 181
+   "days_away": 180
   },
   {
    "curve": [
@@ -1568,7 +1568,7 @@
    "sunrise": "5:53 am",
    "sunset": "8:34 pm",
    "leave_sf": "4:33 am",
-   "days_away": 207
+   "days_away": 206
   },
   {
    "curve": [
@@ -1653,7 +1653,7 @@
    "sunrise": "5:54 am",
    "sunset": "8:34 pm",
    "leave_sf": "4:34 am",
-   "days_away": 208
+   "days_away": 207
   },
   {
    "curve": [
@@ -1738,7 +1738,7 @@
    "sunrise": "5:54 am",
    "sunset": "8:33 pm",
    "leave_sf": "5:01 am",
-   "days_away": 209
+   "days_away": 208
   },
   {
    "curve": [
@@ -1823,7 +1823,7 @@
    "sunrise": "7:30 am",
    "sunset": "6:16 pm",
    "leave_sf": "2:31 pm",
-   "days_away": 323
+   "days_away": 322
   },
   {
    "curve": [
@@ -1900,7 +1900,7 @@
    "sunrise": "7 am",
    "sunset": "4:54 pm",
    "leave_sf": "12:31 pm",
-   "days_away": 351
+   "days_away": 350
   },
   {
    "curve": [
@@ -1977,7 +1977,7 @@
    "sunrise": "7:24 am",
    "sunset": "5:08 pm",
    "leave_sf": "12:22 pm",
-   "days_away": 396
+   "days_away": 395
   },
   {
    "curve": [
@@ -2054,7 +2054,7 @@
    "sunrise": "7:23 am",
    "sunset": "5:09 pm",
    "leave_sf": "1 pm",
-   "days_away": 397
+   "days_away": 396
   },
   {
    "curve": [
@@ -2139,7 +2139,7 @@
    "sunrise": "7:08 am",
    "sunset": "5:38 pm",
    "leave_sf": "11:37 am",
-   "days_away": 424
+   "days_away": 423
   },
   {
    "curve": [
@@ -2224,7 +2224,7 @@
    "sunrise": "7:07 am",
    "sunset": "5:40 pm",
    "leave_sf": "12:10 pm",
-   "days_away": 425
+   "days_away": 424
   },
   {
    "curve": [
@@ -2309,7 +2309,7 @@
    "sunrise": "7:06 am",
    "sunset": "5:41 pm",
    "leave_sf": "12:52 pm",
-   "days_away": 426
+   "days_away": 425
   },
   {
    "curve": [
@@ -2394,7 +2394,7 @@
    "sunrise": "7:05 am",
    "sunset": "5:42 pm",
    "leave_sf": "1:42 pm",
-   "days_away": 427
+   "days_away": 426
   },
   {
    "curve": [
@@ -2479,7 +2479,7 @@
    "sunrise": "6:40 am",
    "sunset": "7:41 pm",
    "leave_sf": "5:20 am",
-   "days_away": 488
+   "days_away": 487
   },
   {
    "curve": [
@@ -2564,7 +2564,7 @@
    "sunrise": "6:39 am",
    "sunset": "7:41 pm",
    "leave_sf": "5:19 am",
-   "days_away": 489
+   "days_away": 488
   },
   {
    "curve": [
@@ -2649,7 +2649,7 @@
    "sunrise": "6:19 am",
    "sunset": "7:55 pm",
    "leave_sf": "4:59 am",
-   "days_away": 504
+   "days_away": 503
   },
   {
    "curve": [
@@ -2734,7 +2734,7 @@
    "sunrise": "6:04 am",
    "sunset": "8:06 pm",
    "leave_sf": "4:44 am",
-   "days_away": 517
+   "days_away": 516
   },
   {
    "curve": [
@@ -2819,7 +2819,7 @@
    "sunrise": "6:03 am",
    "sunset": "8:07 pm",
    "leave_sf": "4:43 am",
-   "days_away": 518
+   "days_away": 517
   },
   {
    "curve": [
@@ -2904,7 +2904,7 @@
    "sunrise": "6:03 am",
    "sunset": "8:08 pm",
    "leave_sf": "5:11 am",
-   "days_away": 519
+   "days_away": 518
   },
   {
    "curve": [
@@ -2989,7 +2989,7 @@
    "sunrise": "5:53 am",
    "sunset": "8:19 pm",
    "leave_sf": "4:33 am",
-   "days_away": 532
+   "days_away": 531
   },
   {
    "curve": [
@@ -3074,7 +3074,7 @@
    "sunrise": "5:52 am",
    "sunset": "8:20 pm",
    "leave_sf": "4:32 am",
-   "days_away": 533
+   "days_away": 532
   },
   {
    "curve": [
@@ -3159,7 +3159,7 @@
    "sunrise": "5:48 am",
    "sunset": "8:28 pm",
    "leave_sf": "4:28 am",
-   "days_away": 546
+   "days_away": 545
   },
   {
    "curve": [
@@ -3244,7 +3244,7 @@
    "sunrise": "5:48 am",
    "sunset": "8:29 pm",
    "leave_sf": "4:28 am",
-   "days_away": 547
+   "days_away": 546
   },
   {
    "curve": [
@@ -3329,7 +3329,7 @@
    "sunrise": "5:49 am",
    "sunset": "8:34 pm",
    "leave_sf": "4:29 am",
-   "days_away": 561
+   "days_away": 560
   },
   {
    "curve": [
@@ -3414,7 +3414,7 @@
    "sunrise": "5:50 am",
    "sunset": "8:34 pm",
    "leave_sf": "5:13 am",
-   "days_away": 564
+   "days_away": 563
   },
   {
    "curve": [
@@ -3499,7 +3499,7 @@
    "sunrise": "5:55 am",
    "sunset": "8:33 pm",
    "leave_sf": "4:35 am",
-   "days_away": 575
+   "days_away": 574
   },
   {
    "curve": [
@@ -3584,7 +3584,7 @@
    "sunrise": "7:19 am",
    "sunset": "6:30 pm",
    "leave_sf": "2:05 pm",
-   "days_away": 677
+   "days_away": 676
   },
   {
    "curve": [
@@ -3669,7 +3669,7 @@
    "sunrise": "7:20 am",
    "sunset": "6:28 pm",
    "leave_sf": "2:36 pm",
-   "days_away": 678
+   "days_away": 677
   },
   {
    "curve": [
@@ -3746,7 +3746,7 @@
    "sunrise": "6:48 am",
    "sunset": "5 pm",
    "leave_sf": "12:02 pm",
-   "days_away": 705
+   "days_away": 704
   },
   {
    "curve": [
@@ -3823,7 +3823,7 @@
    "sunrise": "6:49 am",
    "sunset": "4:59 pm",
    "leave_sf": "12:30 pm",
-   "days_away": 706
+   "days_away": 705
   },
   {
    "curve": [
@@ -3900,7 +3900,7 @@
    "sunrise": "7:16 am",
    "sunset": "4:52 pm",
    "leave_sf": "11:41 am",
-   "days_away": 734
+   "days_away": 733
   },
   {
    "curve": [
@@ -3977,7 +3977,7 @@
    "sunrise": "7:16 am",
    "sunset": "4:52 pm",
    "leave_sf": "12:18 pm",
-   "days_away": 735
+   "days_away": 734
   },
   {
    "curve": [
@@ -4054,7 +4054,7 @@
    "sunrise": "7:23 am",
    "sunset": "5:09 pm",
    "leave_sf": "11:42 am",
-   "days_away": 763
+   "days_away": 762
   },
   {
    "curve": [
@@ -4131,7 +4131,7 @@
    "sunrise": "7:23 am",
    "sunset": "5:10 pm",
    "leave_sf": "12:23 pm",
-   "days_away": 764
+   "days_away": 763
   },
   {
    "curve": [
@@ -4208,7 +4208,7 @@
    "sunrise": "7:15 am",
    "sunset": "5:28 pm",
    "leave_sf": "1:23 pm",
-   "days_away": 781
+   "days_away": 780
   },
   {
    "curve": [
@@ -4293,7 +4293,7 @@
    "sunrise": "6:55 am",
    "sunset": "7:32 pm",
    "leave_sf": "5:35 am",
-   "days_away": 844
+   "days_away": 843
   },
   {
    "curve": [
@@ -4378,7 +4378,7 @@
    "sunrise": "6:16 am",
    "sunset": "7:57 pm",
    "leave_sf": "4:56 am",
-   "days_away": 872
+   "days_away": 871
   },
   {
    "curve": [
@@ -4463,7 +4463,7 @@
    "sunrise": "6:15 am",
    "sunset": "7:57 pm",
    "leave_sf": "4:55 am",
-   "days_away": 873
+   "days_away": 872
   },
   {
    "curve": [
@@ -4548,7 +4548,7 @@
    "sunrise": "6:14 am",
    "sunset": "7:58 pm",
    "leave_sf": "5:36 am",
-   "days_away": 874
+   "days_away": 873
   },
   {
    "curve": [
@@ -4633,7 +4633,7 @@
    "sunrise": "6:02 am",
    "sunset": "8:09 pm",
    "leave_sf": "4:42 am",
-   "days_away": 886
+   "days_away": 885
   },
   {
    "curve": [
@@ -4718,7 +4718,7 @@
    "sunrise": "6:01 am",
    "sunset": "8:10 pm",
    "leave_sf": "4:41 am",
-   "days_away": 887
+   "days_away": 886
   },
   {
    "curve": [
@@ -4803,7 +4803,7 @@
    "sunrise": "5:52 am",
    "sunset": "8:20 pm",
    "leave_sf": "4:32 am",
-   "days_away": 900
+   "days_away": 899
   },
   {
    "curve": [
@@ -4888,7 +4888,7 @@
    "sunrise": "5:51 am",
    "sunset": "8:21 pm",
    "leave_sf": "4:31 am",
-   "days_away": 901
+   "days_away": 900
   },
   {
    "curve": [
@@ -4973,7 +4973,7 @@
    "sunrise": "5:51 am",
    "sunset": "8:22 pm",
    "leave_sf": "4:31 am",
-   "days_away": 902
+   "days_away": 901
   },
   {
    "curve": [
@@ -5058,7 +5058,7 @@
    "sunrise": "5:50 am",
    "sunset": "8:23 pm",
    "leave_sf": "5:11 am",
-   "days_away": 903
+   "days_away": 902
   },
   {
    "curve": [
@@ -5143,7 +5143,7 @@
    "sunrise": "5:48 am",
    "sunset": "8:30 pm",
    "leave_sf": "4:28 am",
-   "days_away": 915
+   "days_away": 914
   },
   {
    "curve": [
@@ -5228,7 +5228,7 @@
    "sunrise": "5:48 am",
    "sunset": "8:30 pm",
    "leave_sf": "4:28 am",
-   "days_away": 916
+   "days_away": 915
   },
   {
    "curve": [
@@ -5313,7 +5313,7 @@
    "sunrise": "5:47 am",
    "sunset": "8:31 pm",
    "leave_sf": "4:27 am",
-   "days_away": 917
+   "days_away": 916
   },
   {
    "curve": [
@@ -5398,7 +5398,7 @@
    "sunrise": "5:48 am",
    "sunset": "8:31 pm",
    "leave_sf": "4:46 am",
-   "days_away": 918
+   "days_away": 917
   },
   {
    "curve": [
@@ -5483,7 +5483,7 @@
    "sunrise": "5:50 am",
    "sunset": "8:34 pm",
    "leave_sf": "4:30 am",
-   "days_away": 930
+   "days_away": 929
   },
   {
    "curve": [
@@ -5568,7 +5568,7 @@
    "sunrise": "5:50 am",
    "sunset": "8:34 pm",
    "leave_sf": "4:30 am",
-   "days_away": 931
+   "days_away": 930
   },
   {
    "curve": [
@@ -5653,7 +5653,7 @@
    "sunrise": "5:57 am",
    "sunset": "8:32 pm",
    "leave_sf": "4:37 am",
-   "days_away": 945
+   "days_away": 944
   },
   {
    "curve": [
@@ -5738,7 +5738,7 @@
    "sunrise": "5:58 am",
    "sunset": "8:31 pm",
    "leave_sf": "4:38 am",
-   "days_away": 946
+   "days_away": 945
   },
   {
    "curve": [
@@ -5831,7 +5831,7 @@
    "sunrise": "7:10 am",
    "sunset": "6:44 pm",
    "leave_sf": "3:02 pm",
-   "days_away": 1033
+   "days_away": 1032
   },
   {
    "curve": [
@@ -5908,7 +5908,7 @@
    "sunrise": "6:37 am",
    "sunset": "5:09 pm",
    "leave_sf": "12:39 pm",
-   "days_away": 1061
+   "days_away": 1060
   },
   {
    "curve": [
@@ -5985,7 +5985,7 @@
    "sunrise": "7:07 am",
    "sunset": "4:52 pm",
    "leave_sf": "11:46 am",
-   "days_away": 1089
+   "days_away": 1088
   },
   {
    "curve": [
@@ -6062,7 +6062,7 @@
    "sunrise": "7:08 am",
    "sunset": "4:52 pm",
    "leave_sf": "12:19 pm",
-   "days_away": 1090
+   "days_away": 1089
   },
   {
    "curve": [
@@ -6139,7 +6139,7 @@
    "sunrise": "7:23 am",
    "sunset": "5:01 pm",
    "leave_sf": "11:37 am",
-   "days_away": 1118
+   "days_away": 1117
   },
   {
    "curve": [
@@ -6216,7 +6216,7 @@
    "sunrise": "7:24 am",
    "sunset": "5:02 pm",
    "leave_sf": "12:15 pm",
-   "days_away": 1119
+   "days_away": 1118
   },
   {
    "curve": [
@@ -6293,7 +6293,7 @@
    "sunrise": "7:24 am",
    "sunset": "5:02 pm",
    "leave_sf": "1 pm",
-   "days_away": 1120
+   "days_away": 1119
   },
   {
    "curve": [
@@ -6370,7 +6370,7 @@
    "sunrise": "7:15 am",
    "sunset": "5:29 pm",
    "leave_sf": "11:38 am",
-   "days_away": 1147
+   "days_away": 1146
   },
   {
    "curve": [
@@ -6455,7 +6455,7 @@
    "sunrise": "7:14 am",
    "sunset": "5:31 pm",
    "leave_sf": "12:20 pm",
-   "days_away": 1148
+   "days_away": 1147
   },
   {
    "curve": [
@@ -6540,7 +6540,7 @@
    "sunrise": "7:13 am",
    "sunset": "5:32 pm",
    "leave_sf": "1:05 pm",
-   "days_away": 1149
+   "days_away": 1148
   },
   {
    "curve": [
@@ -6625,7 +6625,7 @@
    "sunrise": "6:26 am",
    "sunset": "7:49 pm",
    "leave_sf": "5:59 am",
-   "days_away": 1229
+   "days_away": 1228
   },
   {
    "curve": [
@@ -6710,7 +6710,7 @@
    "sunrise": "5:57 am",
    "sunset": "8:14 pm",
    "leave_sf": "4:37 am",
-   "days_away": 1257
+   "days_away": 1256
   },
   {
    "curve": [
@@ -6795,7 +6795,7 @@
    "sunrise": "5:56 am",
    "sunset": "8:15 pm",
    "leave_sf": "5:30 am",
-   "days_away": 1258
+   "days_away": 1257
   },
   {
    "curve": [
@@ -6880,7 +6880,7 @@
    "sunrise": "5:48 am",
    "sunset": "8:32 pm",
    "leave_sf": "4:28 am",
-   "days_away": 1285
+   "days_away": 1284
   },
   {
    "curve": [
@@ -6965,7 +6965,7 @@
    "sunrise": "5:48 am",
    "sunset": "8:32 pm",
    "leave_sf": "4:28 am",
-   "days_away": 1286
+   "days_away": 1285
   },
   {
    "curve": [
@@ -7050,7 +7050,7 @@
    "sunrise": "5:48 am",
    "sunset": "8:33 pm",
    "leave_sf": "5:19 am",
-   "days_away": 1287
+   "days_away": 1286
   },
   {
    "curve": [
@@ -7135,7 +7135,7 @@
    "sunrise": "6 am",
    "sunset": "8:30 pm",
    "leave_sf": "4:40 am",
-   "days_away": 1314
+   "days_away": 1313
   },
   {
    "curve": [
@@ -7220,7 +7220,7 @@
    "sunrise": "6:01 am",
    "sunset": "8:30 pm",
    "leave_sf": "4:41 am",
-   "days_away": 1315
+   "days_away": 1314
   },
   {
    "curve": [
@@ -7297,7 +7297,7 @@
    "sunrise": "7:21 am",
    "sunset": "4:55 pm",
    "leave_sf": "12:19 pm",
-   "days_away": 1474
+   "days_away": 1473
   },
   {
    "curve": [
@@ -7374,7 +7374,7 @@
    "sunrise": "7:21 am",
    "sunset": "5:18 pm",
    "leave_sf": "11:38 am",
-   "days_away": 1502
+   "days_away": 1501
   },
   {
    "curve": [
@@ -7451,7 +7451,7 @@
    "sunrise": "7:20 am",
    "sunset": "5:19 pm",
    "leave_sf": "12:17 pm",
-   "days_away": 1503
+   "days_away": 1502
   },
   {
    "curve": [
@@ -7528,7 +7528,7 @@
    "sunrise": "7:20 am",
    "sunset": "5:21 pm",
    "leave_sf": "1:02 pm",
-   "days_away": 1504
+   "days_away": 1503
   },
   {
    "curve": [
@@ -7613,7 +7613,7 @@
    "sunrise": "6:55 am",
    "sunset": "5:52 pm",
    "leave_sf": "12:21 pm",
-   "days_away": 1532
+   "days_away": 1531
   }
  ],
  "saturdays": [
@@ -7628,7 +7628,7 @@
    "sunset": "5:53 pm",
    "sunset_h": 17.88,
    "minutes_before_sunset": 88,
-   "days_away": 72,
+   "days_away": 71,
    "sunday": false,
    "curve": [
     [
@@ -7716,7 +7716,7 @@
    "sunset": "5:02 pm",
    "sunset_h": 17.03,
    "minutes_before_sunset": 51,
-   "days_away": 338,
+   "days_away": 337,
    "sunday": false,
    "curve": [
     [
@@ -7800,7 +7800,7 @@
    "sunset": "4:54 pm",
    "sunset_h": 16.9,
    "minutes_before_sunset": 33,
-   "days_away": 352,
+   "days_away": 351,
    "sunday": false,
    "curve": [
     [
@@ -7880,7 +7880,7 @@
    "sunset": "4:52 pm",
    "sunset_h": 16.87,
    "minutes_before_sunset": 97,
-   "days_away": 366,
+   "days_away": 365,
    "sunday": false,
    "curve": [
     [
@@ -7960,7 +7960,7 @@
    "sunset": "4:56 pm",
    "sunset_h": 16.93,
    "minutes_before_sunset": 87,
-   "days_away": 380,
+   "days_away": 379,
    "sunday": false,
    "curve": [
     [
@@ -8040,7 +8040,7 @@
    "sunset": "5 pm",
    "sunset_h": 17.0,
    "minutes_before_sunset": 49,
-   "days_away": 751,
+   "days_away": 750,
    "sunday": false,
    "curve": [
     [
@@ -8124,7 +8124,7 @@
    "sunset": "5:11 pm",
    "sunset_h": 17.18,
    "minutes_before_sunset": 60,
-   "days_away": 765,
+   "days_away": 764,
    "sunday": false,
    "curve": [
     [
@@ -8208,7 +8208,7 @@
    "sunset": "5:33 pm",
    "sunset_h": 17.55,
    "minutes_before_sunset": 48,
-   "days_away": 1150,
+   "days_away": 1149,
    "sunday": false,
    "curve": [
     [
@@ -8296,7 +8296,7 @@
    "sunset": "6:19 pm",
    "sunset_h": 18.32,
    "minutes_before_sunset": 71,
-   "days_away": 1416,
+   "days_away": 1415,
    "sunday": false,
    "curve": [
     [
@@ -8388,7 +8388,7 @@
    "sunset": "4:55 pm",
    "sunset_h": 16.92,
    "minutes_before_sunset": 105,
-   "days_away": 1444,
+   "days_away": 1443,
    "sunday": false,
    "curve": [
     [
@@ -8470,7 +8470,7 @@
    "sunset": "4:54 pm",
    "sunset_h": 16.9,
    "minutes_before_sunset": 176,
-   "days_away": 10,
+   "days_away": 9,
    "sunday": true,
    "below_zero": "12:51 pm",
    "below_zero_h": 12.85,
@@ -8488,7 +8488,7 @@
    "sunset": "5:02 pm",
    "sunset_h": 17.03,
    "minutes_before_sunset": 154,
-   "days_away": 24,
+   "days_away": 23,
    "sunday": true,
    "below_zero": "1:38 pm",
    "below_zero_h": 13.63,
@@ -8506,7 +8506,7 @@
    "sunset": "5:37 pm",
    "sunset_h": 17.62,
    "minutes_before_sunset": 41,
-   "days_away": 58,
+   "days_away": 57,
    "sunday": false,
    "below_zero": "4:04 pm",
    "below_zero_h": 16.07,
@@ -8524,7 +8524,7 @@
    "sunset": "7:20 pm",
    "sunset_h": 19.33,
    "minutes_before_sunset": 187,
-   "days_away": 100,
+   "days_away": 99,
    "sunday": false,
    "below_zero": "3:21 pm",
    "below_zero_h": 15.35,
@@ -8542,7 +8542,7 @@
    "sunset": "5:07 pm",
    "sunset_h": 17.12,
    "minutes_before_sunset": 175,
-   "days_away": 394,
+   "days_away": 393,
    "sunday": false,
    "below_zero": "1:02 pm",
    "below_zero_h": 13.03,
@@ -8560,7 +8560,7 @@
    "sunset": "5:21 pm",
    "sunset_h": 17.35,
    "minutes_before_sunset": 165,
-   "days_away": 408,
+   "days_away": 407,
    "sunday": false,
    "below_zero": "1:22 pm",
    "below_zero_h": 13.37,
@@ -8578,7 +8578,7 @@
    "sunset": "5:37 pm",
    "sunset_h": 17.62,
    "minutes_before_sunset": 230,
-   "days_away": 423,
+   "days_away": 422,
    "sunday": true,
    "below_zero": "12:39 pm",
    "below_zero_h": 12.65,
@@ -8596,7 +8596,7 @@
    "sunset": "5:53 pm",
    "sunset_h": 17.88,
    "minutes_before_sunset": 221,
-   "days_away": 437,
+   "days_away": 436,
    "sunday": true,
    "below_zero": "1:53 pm",
    "below_zero_h": 13.88,
@@ -8614,7 +8614,7 @@
    "sunset": "5:26 pm",
    "sunset_h": 17.43,
    "minutes_before_sunset": 141,
-   "days_away": 779,
+   "days_away": 778,
    "sunday": false,
    "below_zero": "1:41 pm",
    "below_zero_h": 13.68,
@@ -8632,7 +8632,7 @@
    "sunset": "5:42 pm",
    "sunset_h": 17.7,
    "minutes_before_sunset": 150,
-   "days_away": 793,
+   "days_away": 792,
    "sunday": false,
    "below_zero": "1:55 pm",
    "below_zero_h": 13.92,
@@ -8650,7 +8650,7 @@
    "sunset": "5:57 pm",
    "sunset_h": 17.95,
    "minutes_before_sunset": 243,
-   "days_away": 807,
+   "days_away": 806,
    "sunday": false,
    "below_zero": "1:21 pm",
    "below_zero_h": 13.35,
@@ -8670,7 +8670,7 @@
    "sunset": "4:57 pm",
    "sunset_h": 16.95,
    "minutes_before_sunset": -108,
-   "days_away": 16,
+   "days_away": 15,
    "sunday": false,
    "why": "after dark"
   },
@@ -8685,7 +8685,7 @@
    "sunset": "5:22 pm",
    "sunset_h": 17.37,
    "minutes_before_sunset": -12,
-   "days_away": 44,
+   "days_away": 43,
    "sunday": false,
    "why": "after dark"
   },
@@ -8700,7 +8700,7 @@
    "sunset": "8:34 pm",
    "sunset_h": 20.57,
    "minutes_before_sunset": 934,
-   "days_away": 205,
+   "days_away": 204,
    "sunday": false,
    "why": "before sunrise"
   },
@@ -8715,7 +8715,7 @@
    "sunset": "8:20 pm",
    "sunset_h": 20.33,
    "minutes_before_sunset": 984,
-   "days_away": 233,
+   "days_away": 232,
    "sunday": false,
    "why": "before sunrise"
   },
@@ -8730,7 +8730,7 @@
    "sunset": "6:15 pm",
    "sunset_h": 18.25,
    "minutes_before_sunset": 0,
-   "days_away": 324,
+   "days_away": 323,
    "sunday": false,
    "why": "right at sunset"
   },
@@ -8745,7 +8745,7 @@
    "sunset": "8:26 pm",
    "sunset_h": 20.43,
    "minutes_before_sunset": 885,
-   "days_away": 590,
+   "days_away": 589,
    "sunday": false,
    "why": "before sunrise"
   },
@@ -8760,7 +8760,7 @@
    "sunset": "4:57 pm",
    "sunset_h": 16.95,
    "minutes_before_sunset": -74,
-   "days_away": 709,
+   "days_away": 708,
    "sunday": false,
    "why": "after dark"
   },
@@ -8775,7 +8775,7 @@
    "sunset": "4:53 pm",
    "sunset_h": 16.88,
    "minutes_before_sunset": -12,
-   "days_away": 737,
+   "days_away": 736,
    "sunday": false,
    "why": "after dark"
   }
@@ -8790,7 +8790,7 @@
    "low_time": "7 am",
    "low_h": 7.0,
    "sunrise": "6:07 am",
-   "days_away": 149,
+   "days_away": 148,
    "sunrise_h": 6.12,
    "curve": [
     [
@@ -8892,7 +8892,7 @@
    "low_time": "7:01 am",
    "low_h": 7.02,
    "sunrise": "5:55 am",
-   "days_away": 163,
+   "days_away": 162,
    "sunrise_h": 5.92,
    "curve": [
     [
@@ -8994,7 +8994,7 @@
    "low_time": "6:01 am",
    "low_h": 6.02,
    "sunrise": "5:49 am",
-   "days_away": 177,
+   "days_away": 176,
    "sunrise_h": 5.82,
    "curve": [
     [
@@ -9096,7 +9096,7 @@
    "low_time": "6:05 am",
    "low_h": 6.08,
    "sunrise": "5:48 am",
-   "days_away": 191,
+   "days_away": 190,
    "sunrise_h": 5.8,
    "curve": [
     [
@@ -9198,7 +9198,7 @@
    "low_time": "7:50 am",
    "low_h": 7.83,
    "sunrise": "5:52 am",
-   "days_away": 534,
+   "days_away": 533,
    "sunrise_h": 5.87,
    "curve": [
     [
@@ -9300,7 +9300,7 @@
    "low_time": "7:52 am",
    "low_h": 7.87,
    "sunrise": "5:48 am",
-   "days_away": 548,
+   "days_away": 547,
    "sunrise_h": 5.8,
    "curve": [
     [
@@ -9402,7 +9402,7 @@
    "low_time": "6:49 am",
    "low_h": 6.82,
    "sunrise": "5:49 am",
-   "days_away": 562,
+   "days_away": 561,
    "sunrise_h": 5.82,
    "curve": [
     [
@@ -9504,7 +9504,7 @@
    "low_time": "6:23 am",
    "low_h": 6.38,
    "sunrise": "6:06 am",
-   "days_away": 591,
+   "days_away": 590,
    "sunrise_h": 6.1,
    "curve": [
     [
@@ -9606,7 +9606,7 @@
    "low_time": "9:40 am",
    "low_h": 9.67,
    "sunrise": "5:58 am",
-   "days_away": 891,
+   "days_away": 890,
    "sunrise_h": 5.97,
    "curve": [
     [
@@ -9708,7 +9708,7 @@
    "low_time": "8:25 am",
    "low_h": 8.42,
    "sunrise": "5:48 am",
-   "days_away": 919,
+   "days_away": 918,
    "sunrise_h": 5.8,
    "curve": [
     [
@@ -9810,7 +9810,7 @@
    "low_time": "8:31 am",
    "low_h": 8.52,
    "sunrise": "5:51 am",
-   "days_away": 933,
+   "days_away": 932,
    "sunrise_h": 5.85,
    "curve": [
     [
@@ -9912,7 +9912,7 @@
    "low_time": "7:19 am",
    "low_h": 7.32,
    "sunrise": "5:59 am",
-   "days_away": 947,
+   "days_away": 946,
    "sunrise_h": 5.98,
    "curve": [
     [
@@ -10014,7 +10014,7 @@
    "low_time": "6:47 am",
    "low_h": 6.78,
    "sunrise": "6:12 am",
-   "days_away": 1241,
+   "days_away": 1240,
    "sunrise_h": 6.2,
    "curve": [
     [
@@ -10116,7 +10116,7 @@
    "low_time": "6:11 am",
    "low_h": 6.18,
    "sunrise": "5:58 am",
-   "days_away": 1255,
+   "days_away": 1254,
    "sunrise_h": 5.97,
    "curve": [
     [
@@ -10218,7 +10218,7 @@
    "low_time": "5:53 am",
    "low_h": 5.88,
    "sunrise": "5:50 am",
-   "days_away": 1269,
+   "days_away": 1268,
    "sunrise_h": 5.83,
    "curve": [
     [
@@ -10320,7 +10320,7 @@
    "low_time": "5:59 am",
    "low_h": 5.98,
    "sunrise": "5:48 am",
-   "days_away": 1284,
+   "days_away": 1283,
    "sunrise_h": 5.8,
    "curve": [
     [
